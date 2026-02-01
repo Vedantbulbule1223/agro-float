@@ -1,3 +1,5 @@
-/ARGO_DOWNSAMPLED.db
+/ARGO_DOWNSAMPLED.db/
 /ARGO_RAW.db
- 
+ /venv/
+__pycache__/
+
